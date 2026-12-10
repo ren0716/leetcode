@@ -9,7 +9,6 @@ class Solution:
             new = op[1]
             position = table[old]
             nums[position] = new
-            del table[old]
             table[new] = position
         return nums 
         
